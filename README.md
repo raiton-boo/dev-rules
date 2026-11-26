@@ -4,14 +4,14 @@
 
 ## 規約一覧
 
-| ファイル                                 | 概要                                                         |
-| :--------------------------------------- | :----------------------------------------------------------- |
-| [ISSUE.md](./ISSUE.md)                   | Issueの作成ルール、テンプレート、ラベル運用                  |
-| [BRANCHING.md](./BRANCHING.md)           | ブランチ戦略、命名規則、接頭辞の種類、Gitコマンド                         |
-| [COMMIT-MESSAGE.md](./COMMIT-MESSAGE.md) | コミットメッセージの書式                |
-| [PR.md](./PR.md)                         | プルリクエストの作成ルール、テンプレート、マージ方式、hotfix |
-| [CODING-STYLE.md](./CODING-STYLE.md)     | 命名、実装、エラーハンドリング、型安全性、セキュリティ       |
-| [AI-GUIDELINES.md](./AI-GUIDELINES.md)   | AIアシスタント利用時の権限・安全ルール                       |
+| ファイル | 概要 |
+| :-- | :-- |
+| [ISSUE.md](./ISSUE.md) | Issueの作成ルール、テンプレート、ラベル運用 |
+| [BRANCHING.md](./BRANCHING.md) | ブランチ戦略、命名規則、接頭辞の種類、Gitコマンド |
+| [COMMIT-MESSAGE.md](./COMMIT-MESSAGE.md) | コミットメッセージの書式 |
+| [PR.md](./PR.md) | プルリクエストの作成ルール、テンプレート、マージ方式、hotfix |
+| [CODING-STYLE.md](./CODING-STYLE.md) | 命名、実装、エラーハンドリング、型安全性、セキュリティ |
+| [AI-GUIDELINES.md](./AI-GUIDELINES.md) | AIアシスタント利用時の権限・安全ルール |
 
 ## 基本フロー
 

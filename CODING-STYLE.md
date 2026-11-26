@@ -1,7 +1,6 @@
 # コーディング規約 (Coding Guidelines)
 
-本規約は、コードの可読性と保守性を高め、属人性を排除することを目的とする。
-フォーマットなどの「機械が判断できること」はツールに任せ、人間（とAI）は「設計と意図」に集中する。
+本規約は、コードの可読性と保守性を高め、属人性を排除することを目的とする。フォーマットなどの「機械が判断できること」はツールに任せ、人間（とAI）は「設計と意図」に集中する。
 
 ## 要点
 
@@ -35,11 +34,11 @@
 - **マジックナンバーの禁止**: 意味のある数値や特定の文字列は、コード内に直接書かずに「定数」として定義し、名前を与える。
 - **単一責任の原則 (SRP)**: 1つの関数やファイルは、1つの役割だけを持つようにする。処理が長くなりすぎた場合は、適切に分割を検討する。
 
-| ルール                 | OK                                                  | NG                                      |
-| :--------------------- | :-------------------------------------------------- | :-------------------------------------- |
-| 早期リターン           | `if (!user) return;` を先頭に書き、本処理を浅くする | 本処理を `if (user) { ... }` で包む     |
-| マジックナンバーの禁止 | `const MAX_RETRY = 3;` を使う                       | `if (count > 3)` と直接書く             |
-| 単一責任               | 取得・整形・表示を、別の関数に分ける                | 1つの関数に、取得から表示までを詰め込む |
+| ルール | OK | NG |
+| :-- | :-- | :-- |
+| 早期リターン | `if (!user) return;` を先頭に書き、本処理を浅くする | 本処理を `if (user) { ... }` で包む |
+| マジックナンバーの禁止 | `const MAX_RETRY = 3;` を使う | `if (count > 3)` と直接書く |
+| 単一責任 | 取得・整形・表示を、別の関数に分ける | 1つの関数に、取得から表示までを詰め込む |
 
 ---
 
@@ -86,15 +85,15 @@
 
 共通の原則（1〜7）は全言語に適用する。言語によって異なる点のみ、以下で定める。
 
-| 項目             | Python             | PHP                | Go                                        | TypeScript (JS)       |
-| :--------------- | :----------------- | :----------------- | :---------------------------------------- | :-------------------- |
-| 変数・関数       | `snake_case`       | `camelCase`        | 非公開は `camelCase`、公開は `PascalCase` | `camelCase`           |
-| クラス・型       | `PascalCase`       | `PascalCase`       | `PascalCase`                              | `PascalCase`          |
-| 定数             | `UPPER_SNAKE_CASE` | `UPPER_SNAKE_CASE` | 非公開は `camelCase`、公開は `PascalCase` | `UPPER_SNAKE_CASE`    |
-| Docstring の書式 | Google スタイル    | PHPDoc             | godoc                                     | TSDoc                 |
-| Formatter        | Black              | Pint               | gofmt                                     | Biome または Prettier |
-| Linter           | Ruff               | PHPStan            | golangci-lint                             | Biome または ESLint   |
-| 準拠する標準     | PEP 8              | PSR-12             | Effective Go                              | －                    |
+| 項目 | Python | PHP | Go | TypeScript (JS) |
+| :-- | :-- | :-- | :-- | :-- |
+| 変数・関数 | `snake_case` | `camelCase` | 非公開は `camelCase`、公開は `PascalCase` | `camelCase` |
+| クラス・型 | `PascalCase` | `PascalCase` | `PascalCase` | `PascalCase` |
+| 定数 | `UPPER_SNAKE_CASE` | `UPPER_SNAKE_CASE` | 非公開は `camelCase`、公開は `PascalCase` | `UPPER_SNAKE_CASE` |
+| Docstring の書式 | Google スタイル | PHPDoc | godoc | TSDoc |
+| Formatter | Black | Pint | gofmt | Biome または Prettier |
+| Linter | Ruff | PHPStan | golangci-lint | Biome または ESLint |
+| 準拠する標準 | PEP 8 | PSR-12 | Effective Go | － |
 
 - Python は Ruff を Linter 専用で使う（整形は Black に任せる）。
 - 「6. 型の安全性」は TypeScript が対象。JavaScript は JSDoc で型を補う。
